@@ -52,6 +52,10 @@ a:hover {
 }
 
 .TextCreateAccount {
-    margin-left: 1340px;
-    margin-top: -410px;
+    margin-left: 1290px;
+    margin-top: -446px;
+}
+
+.TextCreateAccount a {
+    color: black;
 }
