@@ -8,5 +8,10 @@ namespace UniversalNotes.Controllers
         {
             return View();
         }
+
+        public IActionResult RegistrationNewUser()
+        {
+            return View();
+        }
     }
 }
