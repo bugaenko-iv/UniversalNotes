@@ -2,7 +2,7 @@
 
 namespace UniversalNotes.Controllers
 {
-    public class NotesController : Controller
+    public class RegistrationController : Controller
     {
         public IActionResult Index()
         {
