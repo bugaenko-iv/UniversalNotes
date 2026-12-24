@@ -15,13 +15,7 @@ html {
     border-color: #ced4da;
 }
 
-html {
-    position: relative;
-    min-height: 100%;
-}
-
 body {
-    margin-bottom: 60px;
     background-color: #EDEDED;
 }
 
@@ -42,14 +36,6 @@ body {
     margin: 0 auto;
     width: 250px;
     padding-top: 250px;
-}
-
-a {
-    text-decoration: none;
-}
-
-a:hover {
-    text-decoration: none;
 }
 
 .TextCreateAccount {
